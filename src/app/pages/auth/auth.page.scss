@@ -1,0 +1,53 @@
+.login-bg {
+  --background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+.d-flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.auth-form {
+  width: 90%;
+  max-width: 400px;
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.validators {
+  font-size: 0.8rem;
+  color: #ff4d4d;
+  margin-bottom: 0.5rem;
+}
+
+.forgot-pass {
+  font-size: 0.85rem;
+  text-align: right;
+  margin: 0.8rem 0;
+  color: #0077b6;
+  cursor: pointer;
+}
+
+.submit-btn {
+  --background: linear-gradient(135deg, #0077b6, #00b4d8);
+  --border-radius: 12px;
+  font-weight: bold;
+  box-shadow: 0 6px 12px rgba(0, 183, 255, 0.3);
+}
+
+.register-btn {
+  --background: linear-gradient(135deg, #ff7eb3, #ff758c);
+  --border-radius: 12px;
+  font-weight: bold;
+  margin-top: 1rem;
+  box-shadow: 0 6px 12px rgba(255, 118, 155, 0.3);
+}
+
+ion-icon {
+  margin-left: 6px;
+}

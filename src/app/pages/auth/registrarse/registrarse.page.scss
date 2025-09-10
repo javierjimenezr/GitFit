@@ -1,0 +1,33 @@
+ion-content {
+  --background: linear-gradient(135deg, #43e97b, #38f9d7); /* degradado verde-azulado */
+}
+
+.d-flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.auth-form {
+  width: 90%;
+  max-width: 400px;
+  background: #ffffffcc; /* efecto transparente + blur */
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.validators {
+  font-size: 0.8rem;
+  color: #ff4d4d;
+  margin-bottom: 0.5rem;
+}
+
+ion-button.submit {
+  --background: linear-gradient(135deg, #38f9d7, #43e97b);
+  --border-radius: 12px;
+  font-weight: bold;
+  box-shadow: 0 6px 12px rgba(56, 249, 215, 0.3);
+}

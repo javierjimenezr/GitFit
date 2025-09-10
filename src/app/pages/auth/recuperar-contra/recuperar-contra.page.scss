@@ -1,0 +1,47 @@
+ion-content {
+  --background: linear-gradient(135deg, #f6d365, #fda085);
+}
+
+.d-flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.auth-form {
+  width: 90%;
+  max-width: 400px;
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.recover-text {
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  color: #444;
+  text-align: center;
+}
+
+.recover-text ion-icon {
+  font-size: 1.5em;
+  color: #ff7b54;
+  vertical-align: middle;
+  margin-left: 6px;
+}
+
+.validators {
+  font-size: 0.8rem;
+  color: #ff4d4d;
+  margin-bottom: 0.5rem;
+}
+
+ion-button.submit {
+  --background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  --border-radius: 12px;
+  font-weight: bold;
+  box-shadow: 0 6px 12px rgba(255, 118, 155, 0.3);
+}
